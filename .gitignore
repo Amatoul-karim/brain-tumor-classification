@@ -1,0 +1,23 @@
+# Environnement virtuel Python
+env/
+venv/
+
+# Données (trop volumineuses / non destinées à GitHub)
+data/
+data_clean/
+gradcam_outputs/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Cache des poids pré-entraînés PyTorch (téléchargé automatiquement)
+.cache/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Rapports générés (régénérables en relançant les scripts)
+test_report.txt
+confusion_matrix.png
