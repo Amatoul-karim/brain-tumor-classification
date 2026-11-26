@@ -1,0 +1,11 @@
+Classification du sous-type - uniquement parmi les anomalies reelles
+
+              precision    recall  f1-score   support
+
+      glioma     0.9264    0.8015    0.8594       267
+  meningioma     0.7690    0.8814    0.8214       253
+   pituitary     0.9240    0.9205    0.9222       264
+
+    accuracy                         0.8673       784
+   macro avg     0.8731    0.8678    0.8677       784
+weighted avg     0.8748    0.8673    0.8683       784

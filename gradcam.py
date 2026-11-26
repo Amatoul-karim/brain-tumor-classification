@@ -106,7 +106,7 @@ def main():
     correct_dir.mkdir(exist_ok=True)
     error_dir.mkdir(exist_ok=True)
 
-     # On recense tous les fichiers de test avec leur vraie classe
+     # recensement de tous les fichiers de test avec leur vraie classe
     all_files = []
     for cls in class_names:
         for f in (TEST_DIR / cls).iterdir():
