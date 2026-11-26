@@ -155,12 +155,10 @@ def main():
  
         save_figure(image_np, cam, overlay, true_label, pred_label, out_path)
         print(f"Sauvegarde : {out_path} ({'correct' if is_correct else 'ERREUR'})")
- 
-    print(f"\nTermine. Images dans {OUTPUT_DIR}/corrects/ et {OUTPUT_DIR}/erreurs/")
-    print("Regardez en priorite les erreurs glioma<->meningioma : Grad-CAM vous dira")
-    print("si le modele regarde une zone plausible meme quand il se trompe de classe,")
-    print("ou s'il s'est appuie sur un indice non pertinent (bord du cerveau, texte, etc).")
- 
+    print(f"\n[OK] Génération des cartes Grad-CAM terminée.")
+    print(f"     - Prédictions correctes : {OUTPUT_DIR}/corrects/")
+    print(f"     - Erreurs de classification : {OUTPUT_DIR}/erreurs/")
+    print(" conseille : vérifier la focalisation sur les zones tumorales (notamment pour les confusions gliome/méningiome).")
  
 if __name__ == "__main__":
     main()

@@ -66,7 +66,7 @@ if uploaded_file is not None:
 
     st.divider()
 
-    # --- Etage 1 : affichage ---
+    # --- Etage 1 : affichage----
     st.subheader("Étage 1 — Détection d'anomalie")
     if is_anomaly:
         st.error(f"⚠️ Anomalie détectée — score : {anomaly_score*100:.1f}%")
